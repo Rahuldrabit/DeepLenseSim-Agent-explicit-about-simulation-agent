@@ -1,0 +1,6 @@
+[submodule "DeepLenseSim"]
+	path = DeepLenseSim
+	url = https://github.com/mwt5345/DeepLenseSim.git
+[submodule "pyHalo"]
+	path = pyHalo
+	url = https://github.com/dangilman/pyHalo.git
