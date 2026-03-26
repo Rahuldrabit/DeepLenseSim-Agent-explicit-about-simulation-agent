@@ -1,0 +1,70 @@
+{
+  "batch_timestamp": "20260324_111513",
+  "parameters": {
+    "model_config_name": "Model_I",
+    "substructure_type": "no_sub",
+    "n_images": 2,
+    "halo_mass": 1000000000000.0,
+    "z_halo": 0.3,
+    "z_gal": 2.0,
+    "axion_mass": null,
+    "output_dir": "./outputs",
+    "galaxy10_path": null,
+    "cosmology": null,
+    "substructure_config": null,
+    "imaging": null
+  },
+  "n_requested": 2,
+  "n_completed": 2,
+  "n_failed": 0,
+  "total_time_s": 1.446,
+  "errors": [],
+  "known_limitations": [
+    "Model_II: simple_sim_2() sets image_real = image_model + image_model (lens.py:313), doubling model flux instead of adding noise. This is an upstream bug \u2014 outputs are deterministic but noiseless.",
+    "Every DeepLens instantiation calls CDM() regardless of substructure type, adding ~5 s latency per image (lens.py:46)."
+  ],
+  "images": [
+    {
+      "image_id": "ModelI_no_sub_20260324_111513_0000",
+      "image_shape": [
+        150,
+        150
+      ],
+      "model_config_name": "Model_I",
+      "substructure_type": "no_sub",
+      "axion_mass": null,
+      "halo_mass": 1000000000000.0,
+      "z_halo": 0.3,
+      "z_gal": 2.0,
+      "png_file_path": "outputs\\ModelI_no_sub_20260324_111513_0000.png",
+      "npy_file_path": "outputs\\ModelI_no_sub_20260324_111513_0000.npy",
+      "simulation_time_s": 0.72,
+      "pixel_scale_arcsec_per_px": 0.05,
+      "image_size_px": 150,
+      "theta_E": 2.172750819057908,
+      "kappa_sub": 0.0,
+      "gamma_ext": 0.05
+    },
+    {
+      "image_id": "ModelI_no_sub_20260324_111513_0001",
+      "image_shape": [
+        150,
+        150
+      ],
+      "model_config_name": "Model_I",
+      "substructure_type": "no_sub",
+      "axion_mass": null,
+      "halo_mass": 1000000000000.0,
+      "z_halo": 0.3,
+      "z_gal": 2.0,
+      "png_file_path": "outputs\\ModelI_no_sub_20260324_111513_0001.png",
+      "npy_file_path": "outputs\\ModelI_no_sub_20260324_111513_0001.npy",
+      "simulation_time_s": 0.726,
+      "pixel_scale_arcsec_per_px": 0.05,
+      "image_size_px": 150,
+      "theta_E": 2.172750819057908,
+      "kappa_sub": 0.0,
+      "gamma_ext": 0.05
+    }
+  ]
+}

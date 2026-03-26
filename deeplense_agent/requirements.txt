@@ -1,0 +1,25 @@
+# DeepLenseSim Agent — Python dependencies
+#
+# Core simulation libraries (DeepLenseSim + pyHalo) are installed as local
+# editable installs from e:\ML4SCI_Task\DeepLenseSim and e:\ML4SCI_Task\pyHalo.
+# They are NOT listed here to avoid overwriting the local copies.
+
+# ── Pydantic AI ────────────────────────────────────────────────────────────
+pydantic-ai>=0.0.14
+pydantic>=2.5.0
+
+# ── Scientific computing ───────────────────────────────────────────────────
+numpy>=1.23
+matplotlib>=3.7.0      # Agg backend used for PNG generation (no GUI required)
+astropy>=5.0           # FlatLambdaCDM cosmology (used by DeepLens)
+
+# ── Image I/O ──────────────────────────────────────────────────────────────
+Pillow>=9.0.0          # Optional: additional image processing
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0   # .env file support for API keys
+
+# ── Testing ────────────────────────────────────────────────────────────────
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+pytest-mock>=3.11.0
